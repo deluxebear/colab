@@ -1,0 +1,23 @@
+{
+  "skill_name": "colab-notebook",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "帮我写一个 Colab notebook，用 Stable Diffusion XL 生成图片，要能在 Colab 免费 T4 上跑",
+      "expected_output": "一个完整的 .ipynb 文件，包含标题、配置参数、环境安装、模型下载、图片生成、结果展示等 cell",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "看看这个 comfyui_colab_with_manager.ipynb，帮我改进一下，加上错误处理和进度提示",
+      "expected_output": "改进后的 notebook，在关键操作处增加 try/except 错误处理和进度提示",
+      "files": ["/Users/xiongyanlin/projects/colab/comfyui_colab_with_manager.ipynb"]
+    },
+    {
+      "id": 2,
+      "prompt": "写一个 Colab notebook，用 LoRA 微调 Qwen2.5-7B 模型，数据集从 Google Drive 加载",
+      "expected_output": "一个完整的 .ipynb 文件，包含 Drive 挂载、数据加载、LoRA 配置、训练循环、模型保存等 cell",
+      "files": []
+    }
+  ]
+}
