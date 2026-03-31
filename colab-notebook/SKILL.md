@@ -68,7 +68,7 @@ if not torch.cuda.is_available():
     print("请在 Colab 菜单中选择：运行时 → 更改运行时类型 → GPU")
 else:
     print(f"GPU: {torch.cuda.get_device_name(0)}")
-    print(f"显存: {torch.cuda.get_device_properties(0).total_mem / 1024**3:.1f} GB")
+    print(f"显存: {torch.cuda.get_device_properties(0).total_memory / 1024**3:.1f} GB")
 ```
 
 ### pip 安装
